@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/95xp4qk8y5-code/tiny-checkers-01-run-20261201/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 [![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/95xp4qk8y5-code/tiny-checkers-01-run-20261201/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 
-A deterministic 4 KB Python 3.13 English draughts engine built on a 36-bit ghost-square bitboard with Principal Variation Search, transposition table, safe-mobility and trapped-king evaluation, back-rank structure, and 40-ply endgame conversion.
+A deterministic 4 KB Python 3.13 English draughts engine using a trained Gen-3 TwoTower evaluator (16 hidden units, 4 phase buckets), packed integer inference, Principal Variation Search, transposition table, capture extensions and node-based time allocation. Standard library only; no runtime model calls.
 
 ## Run it
 

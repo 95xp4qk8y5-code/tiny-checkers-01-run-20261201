@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/95xp4qk8y5-code/tiny-checkers-01-run-20261201/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 [![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/95xp4qk8y5-code/tiny-checkers-01-run-20261201/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 
-A deterministic 4 KB Python 3.13 English draughts engine combining a trained Gen-3 TwoTower evaluator (gen3_tt16_w6_b4: 16 hidden units, 4 phase buckets) with Gen-4 search (singular extensions, cut-node LMR, countermove table, negative history pruning, dynamic LMR, and prod-calibrated 21M node budget). Standard library only; no runtime model calls.
+A deterministic 4 KB Python 3.13 English draughts engine combining a trained Gen-16d Wide-SWAR PairNet NNUE evaluator (`H=13`, `B=4` phase buckets, `Q=31`, `CM=1189`, `2d_seg` Hessian-RDO quantized weights with natural `<=5`-piece `B0` endgame distillation) and high-NPS PVS search (`S2_g5_retst` TT-clean static futility, dual killers, calibrated RFP/futility/LMR, handicap-aware contempt, and 26M tournament node budget). Standard library only; zero wall-clock, randomness, or runtime model calls.
 
 ## Run it
 
